@@ -1,0 +1,6 @@
+print(13*7)
+print("hey im a\"good girl\"\nthat's why i code well")
+print("hey",7,9,sep="@",end="009\n")
+print("naaz")
+print("hello im \"Naifha Naaz\"\nI love python")
+print("nafisha completed her intermediate in 2021 from kiit higher secndary school\nwith 78% and and a first class division")
